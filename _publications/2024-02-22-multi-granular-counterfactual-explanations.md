@@ -11,5 +11,5 @@ featured: false
 venue_short: "ICAART 2024"
 authors: "Y. Yuan, K. McAreavey, S. Li, W. Liu"
 summary: "Evaluating diverse counterfactual explanations at more than one level of granularity."
-figure: /images/research/counterfactual.svg
+figure: /images/research/counterfactual.png
 ---

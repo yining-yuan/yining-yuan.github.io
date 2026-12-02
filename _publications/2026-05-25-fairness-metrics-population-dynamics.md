@@ -11,5 +11,5 @@ featured: false
 venue_short: "C-MAS @ AAMAS 2026"
 authors: "M. Dankloff, Y. Yuan, N. Ajmeri, V. Yazdanpanah"
 summary: "How the choice of fairness metric shapes population dynamics over the long term."
-figure: /images/research/fairness.svg
+figure: /images/research/fairness.png
 ---

@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
-<defs>
-<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b6fd4"/></marker>
-<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa3b2"/></marker>
-</defs>
-<rect width="460" height="280" fill="#f5f7fb"/>
-<rect x="40" y="60" width="110" height="160" rx="10" fill="#fff" stroke="#9aa3b2" stroke-dasharray="5 5"/><rect x="160" y="60" width="90" height="160" rx="10" fill="#fff" stroke="#9aa3b2" stroke-dasharray="5 5"/><rect x="260" y="60" width="160" height="160" rx="10" fill="#fff" stroke="#9aa3b2" stroke-dasharray="5 5"/><path d="M60 140 L130 140 L190 140 L230 140 C270 140 280 100 320 96 L400 92" fill="none" stroke="#3b6fd4" stroke-width="2.4"/><path d="M230 140 C270 140 280 182 320 186 L400 190" fill="none" stroke="#1f2328" stroke-width="2.4" stroke-dasharray="7 5"/><circle cx="60" cy="140" r="6" fill="#1f2328"/><circle cx="130" cy="140" r="6" fill="#1f2328"/><circle cx="190" cy="140" r="6" fill="#1f2328"/><circle cx="230" cy="140" r="6" fill="#1f2328"/><circle cx="320" cy="96" r="6" fill="#3b6fd4"/><circle cx="400" cy="92" r="6" fill="#3b6fd4"/><circle cx="320" cy="186" r="6" fill="#1f2328"/><circle cx="400" cy="190" r="6" fill="#1f2328"/><text x="95" y="48" text-anchor="middle" fill="#9aa3b2">abstract state</text><text x="400" y="78" text-anchor="middle" fill="#3b6fd4">policy</text><text x="400" y="214" text-anchor="middle" fill="#1f2328">why not?</text>
-</svg>
