@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b6fd4"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa3b2"/></marker>
+</defs>
+<rect width="460" height="280" fill="#f5f7fb"/>
+<line x1="230" y1="40" x2="230" y2="240" stroke="#9aa3b2" stroke-dasharray="3 6"/><text x="115" y="44" text-anchor="middle" fill="#9aa3b2">with regulation</text><text x="345" y="44" text-anchor="middle" fill="#9aa3b2">regulation removed</text><rect x="75" y="64" width="80" height="34" rx="8" fill="#fff" stroke="#3b6fd4" stroke-width="2"/><text x="115" y="86" text-anchor="middle" fill="#3b6fd4">regulator</text><line x1="115" y1="100" x2="115" y2="142" stroke="#3b6fd4" stroke-width="2" marker-end="url(#a)"/><circle cx="115" cy="186" r="40" fill="#fff" stroke="#1f2328" stroke-width="2"/><circle cx="115" cy="186" r="13" fill="#3b6fd4" opacity="0.35"/><rect x="305" y="64" width="80" height="34" rx="8" fill="none" stroke="#9aa3b2" stroke-width="2" stroke-dasharray="5 5"/><circle cx="345" cy="186" r="40" fill="#fff" stroke="#1f2328" stroke-width="2"/><circle cx="345" cy="186" r="15" fill="#3b6fd4"/><text x="115" y="250" text-anchor="middle" fill="#1f2328">learning</text><text x="345" y="250" text-anchor="middle" fill="#1f2328">still complies</text>
+</svg>

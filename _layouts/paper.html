@@ -1,0 +1,23 @@
+---
+layout: site
+---
+<article class="detail">
+  <p class="back"><a href="{{ '/research/' | relative_url }}">← Research</a></p>
+  <p class="venue">{{ page.venue_short }}{% if page.status %} <span class="status">{{ page.status }}</span>{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="authors">{{ page.authors | replace: "Y. Yuan", "<strong>Y. Yuan</strong>" }}</p>
+
+  <img class="detail-fig" src="{{ page.figure | relative_url }}" alt="">
+
+  <p class="lead">{{ page.summary }}</p>
+  {{ content }}
+
+  <p class="links">
+    {% if page.paperurl %}<a href="{{ page.paperurl }}">PDF</a>{% endif %}
+    {% if page.codeurl %}<a href="{{ page.codeurl }}">Code</a>{% endif %}
+    {% if page.demourl %}<a href="{{ page.demourl }}">Demo</a>{% endif %}
+  </p>
+
+  {% if page.venue %}<p class="where">{{ page.venue }}</p>{% endif %}
+  {% if page.citation %}<p class="cite">{{ page.citation }}</p>{% endif %}
+</article>

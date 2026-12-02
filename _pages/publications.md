@@ -1,16 +1,18 @@
 ---
-layout: archive
-title: "Publications"
-permalink: /publications/
-author_profile: true
+layout: site
+title: "Research"
+permalink: /research/
+redirect_from:
+  - /publications/
 ---
+{% assign papers = site.publications | sort: "date" | reverse %}
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<h2>Conference papers</h2>
+{% for p in papers %}{% if p.kind == "conference" %}
+{% include paper-row.html %}
+{% endif %}{% endfor %}
 
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<h2>Workshop papers</h2>
+{% for p in papers %}{% if p.kind == "workshop" %}
+{% include paper-row.html %}
+{% endif %}{% endfor %}
