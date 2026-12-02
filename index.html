@@ -1,66 +1,47 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-layout: archive
-author_profile: true
+layout: site
 ---
-<div class="About">
-	<h1 class="aligncenter">Yining Yuan</h1>
-	<p>
-		<style>
-			.aligncenter {
-				text-align: center;
-			}
-			</style>			
-		<h2>About Me</h2>
-		<p>
-		I am a Ph.D. student at the University of Bristol. My main research interest is norm evolution in multiagent systems, while I am also interested in multiagent reinforcement learning, explainability, and ethical AI.
-		I graduated with a BSc in Information Management and Systems in 2023 from Dalian University of Technology, and a MSc Data Science in 2024 from University of Bristol. 
-		During this journey, my interest in designing agents that collaborate effectively in socio-technical systems continues to grow.
-		Now, I am associated with <a href="https://uob-colldyn.github.io/index">Collective Dynamics Lab</a>
-		under the supervision of 
-		<a href="https://niravajmeri.github.io/">Dr. Nirav Ajmeri</a> and 
-		<a href="https://research-information.bris.ac.uk/en/persons/weiru-liu/">Prof. Weiru Liu</a>.
-		</p>
+<section class="hello">
+  <img src="{{ '/images/profile.jpg' | relative_url }}" alt="Yining Yuan">
+  <div>
+    <h1>Hi, I'm Yining</h1>
+    <p class="role">PhD student in Computer Science, University of Bristol</p>
+    <p class="contact">
+      <a href="mailto:{{ site.author.email }}">Email</a>
+      <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+      <a href="{{ site.author.github }}">GitHub</a>
+      <a href="{{ site.author.linkedin }}">LinkedIn</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+    </p>
+  </div>
+</section>
 
-		<p>
-		Currently, I am also working at <a href="https://www.bristol.ac.uk/golding/supporting-your-research/research-engineering/">Ask-JGI helpdesk</a> to support statistical modelling and data analysis for researchers across University of Bristol. 
-		</p>
+<section class="about">
+  <p>
+    I study how agents in open multi-agent systems comply with, internalise and revise norms as they interact.
+    I look at each stage with a different kind of agent: heuristic agents, reinforcement learning agents, and LLM agents.
+    I also work on explainability for sequential decision-making.
+  </p>
+  <p>
+    I am in the <a href="https://uob-mas.github.io/">Social AI Lab</a>, supervised by
+    <a href="https://niravajmeri.github.io/">Nirav Ajmeri</a> and
+    <a href="https://research-information.bris.ac.uk/en/persons/weiru-liu/">Weiru Liu</a>.
+    Alongside the PhD, I build data tools with PolicyBristol on deprivation and inequality in Bristol.
+  </p>
+</section>
 
-		<p>
-		See my <a href="/cv">CV</a> for more details about my research.
-		</p>
-	</p>
-</div>
+<h2>News</h2>
+<ul class="news">
+  <li><time>Dec 2026</time><span><a href="{{ '/publication/2026-12-01-beyond-compliance-norm-internalisation/' | relative_url }}">Beyond Compliance: Norm Internalisation in Multi-Agent Systems</a> accepted at AAAI 2027.</span></li>
+  <li><time>Sep 2026</time><span><a href="{{ '/publication/2026-09-25-hybrid-sanctioning-social-norms/' | relative_url }}">Hybrid Sanctioning for Improved Social Norms Compliance</a> at EUMAS 2026 in Malmö.</span></li>
+  <li><time>May 2026</time><span>Two workshop papers at AAMAS 2026: COINE and C-MAS.</span></li>
+  <li><time>May 2026</time><span>Joined PolicyBristol as a Research Associate.</span></li>
+  <li><time>Apr 2025</time><span>Talk at the CCAIS seminar series: Social AI and Multi-Agent Systems at Bristol. <a href="https://www.youtube.com/watch?v=n-DChjeb39w&list=PLWZ4Dd-bZXcGtL_ZoXjPGSliSslcpdaJg&index=13">Video</a></span></li>
+  <li><time>Mar 2025</time><span>Demo at <a href="https://ai-uk.turing.ac.uk/exhibitions/">AI UK 2025</a> on norm enforcement in reinforcement learning agents.</span></li>
+</ul>
 
-<div id="news" name="news">
-	<h2>News</h2>
-	<h3>2026</h3>
-        <ul class="publications-list">
-            <li><strong>Yuan, Y.</strong>, Liu, W., &amp; Ajmeri, N. (2026). "Hybrid Sanctioning for Improved Social Norms Compliance." The 23rd European Conference on Multi-Agent Systems (EUMAS), Malmö.</li>
-            <li>Dankloff, M., <strong>Yuan, Y.</strong>, Ajmeri, N., &amp; Yazdanpanah, V. (2026). "Long-term Effects of Fairness Metrics on Population Dynamics." C-MAS 2026: The 4th International Workshop on Citizen-Centric Multiagent Systems.</li>
-            <li>Woodgate, J., Collins, D. E., <strong>Yuan, Y.</strong>, &amp; Ajmeri, N. (2026). "Re-Framing Transparency, Interpretability, and Explainability for Multi-Agent Systems." COINE 2026, Paphos.</li>
-        </ul>
-    <h3>2025</h3>
-        <ul class="publications-list">
-            <li> June: Participated in the Civic and Citizen-Centric AI Systems workshop held at the University of Amsterdam in Amsterdam, Netherlands. 
-            <li> April: Talk at Social AI and Multi-Agent Systems at Bristol: Towards Ethical Sociotechnical Systems <a href="https://www.youtube.com/watch?v=n-DChjeb39w&list=PLWZ4Dd-bZXcGtL_ZoXjPGSliSslcpdaJg&index=13">Youtube video</a> 
-            </li>
-            <li> March: Demostrated in AI UK 2025 as a part of <a href="https://ai-uk.turing.ac.uk/exhibitions/"> From theory to practice in collective AI systems  </a> about norm enforcement in Reinforcement Learning agents.
-            <li> March: Attended <a href="https://www.turing.ac.uk/events/uk-multi-agent-systems-symposium-2025-uk-mas">UK Multi-Agent Systems Symposium 2025 (UK-MAS)</a> at King's College London.  
-            </li>
-        </ul>
-    <h3>2024</h3>
-        <ul class="publications-list">
-            <li> July: Attended
-                <a href="https://essai2024.di.uoa.gr/">2nd European Summer School on Artificial Intelligence 21st Advanced Course on Artificial Intelligence</a>
-            </li>
-            <li> June: Participated in the Civic and Citizen-Centric AI Systems workshop held at the University of Southampton in Southampton, UK. Proposed a project on long-term fairness under population dynamics.
-            </li>
-            <li> February: Present paper at ICAART 2024
-                <a href="https://www.scitepress.org/Link.aspx?doi=10.5220/0012349900003636">Multi-Granular Evaluation of Diverse Counterfactual Explanations</a> in Rome, Italy.
-            </li>
-        </ul>
-
-</div>
+<h2>Featured research <a href="{{ '/research/' | relative_url }}">All research →</a></h2>
+{% assign papers = site.publications | sort: "date" | reverse %}
+{% for p in papers %}{% if p.featured %}
+{% include paper-row.html %}
+{% endif %}{% endfor %}
