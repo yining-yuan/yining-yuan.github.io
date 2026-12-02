@@ -1,0 +1,45 @@
+# Each entry is one row on the Projects page.
+- title: "Deprivation and inequality in Bristol: a data story"
+  role: "PolicyBristol"
+  when: "2026 – now"
+  url: "https://github.com/yining-yuan/Bristol-deprivation-data-visualization"
+  figure: /images/projects/bristol.svg
+  summary: "An interactive website on deprivation in Bristol across education, housing, health and the economy, with ten-year trend charts and ranked comparisons against other major cities. Python pipelines rebuild its data from UK national sources."
+  links:
+    - { label: "Code", url: "https://github.com/yining-yuan/Bristol-deprivation-data-visualization" }
+    - { label: "Data pipelines" }
+    - { label: "Data visualisation" }
+
+- title: "Which musical features make a chord progression likeable?"
+  role: "Ask-JGI"
+  when: "2025 – 2026"
+  url: "https://github.com/yining-yuan/Music-Pattern"
+  figure: /images/projects/chords.svg
+  summary: "A statistical pipeline to discover and then confirm the musical features that predict listener preference, across 800 AI-generated chord progressions and a five-session repeated-listening study."
+  links:
+    - { label: "Code", url: "https://github.com/yining-yuan/Music-Pattern" }
+    - { label: "Statistical modelling" }
+    - { label: "Repeated-measures study" }
+
+- title: "PDFStream: a searchable library of PDF documents"
+  role: "Ask-JGI"
+  when: "2025"
+  url: "https://github.com/yining-yuan/PDFStream"
+  figure: /images/projects/pdfstream.svg
+  summary: "A self-contained tool that takes in batches of PDFs, extracts their text and keywords, and lets you search the collection or ask which documents are most similar to a given one."
+  links:
+    - { label: "Code", url: "https://github.com/yining-yuan/PDFStream" }
+    - { label: "Keyword extraction" }
+    - { label: "Similarity search" }
+
+- title: "Twenty research queries across the university"
+  role: "Ask-JGI"
+  when: "2025 – 2026"
+  figure: /images/projects/queries.svg
+  summary: "Short pieces of AI and data support for researchers in medicine, social policy, history and the arts, starting from scoping the problem with people who are not data specialists."
+  links:
+    - { label: "NLP and topic modelling" }
+    - { label: "Probabilistic record linkage" }
+    - { label: "Bayesian and multilevel modelling" }
+    - { label: "Data-extraction pipelines" }
+    - { label: "Web-based research tools" }

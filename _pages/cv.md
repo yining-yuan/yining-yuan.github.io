@@ -1,5 +1,6 @@
 ---
 layout: site
+accent: black
 title: "CV"
 permalink: /cv/
 redirect_from:
@@ -22,11 +23,11 @@ redirect_from:
   <p class="sub">Overall grade 89.5/100.</p>
 </div>
 
-<h2>Publications <a href="{{ '/research/' | relative_url }}">With figures →</a></h2>
+<h2>Publications</h2>
 {% assign papers = site.publications | sort: "date" | reverse %}
 {% for p in papers %}
 <div class="row">
-  <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><span class="when">{{ p.venue_short }}{% if p.status %} · {{ p.status }}{% endif %}</span>
+  <h3>{{ p.title }}</h3><span class="when">{{ p.venue_short }}{% if p.status %} · {{ p.status }}{% endif %}</span>
   <p class="sub">{{ p.authors | replace: "Y. Yuan", "<strong>Y. Yuan</strong>" }}</p>
 </div>
 {% endfor %}
@@ -51,7 +52,7 @@ redirect_from:
   <h3>Teaching Assistant, University of Bristol</h3><span class="when">Jan 2024 – now</span>
   <ul>
     <li>Co-supervised a bachelor's thesis on building trustworthy LLMs for coding tasks; the paper is under review.</li>
-    <li>Created labs for <a href="https://uob-coms30094.github.io/2026/">COMS30094 Intelligent Agents (2026)</a>, a final-year unit on intelligent agents and multi-agent systems: gridworld agents, search and rescue coordination, strategic interactions, learning agents, and multi-LLM agents. Also created the coursework, on norms and learning in a factory environment.</li>
+    <li>Created labs for COMS30094 Intelligent Agents (2026), a final-year unit on intelligent agents and multi-agent systems: gridworld agents, search and rescue coordination, strategic interactions, learning agents, and multi-LLM agents. Also created the coursework, on norms and learning in a factory environment.</li>
     <li>Supported and graded master's courses in data visualisation, NLP and statistics.</li>
   </ul>
 </div>

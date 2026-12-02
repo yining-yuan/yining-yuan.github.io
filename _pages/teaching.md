@@ -1,5 +1,6 @@
 ---
 layout: site
+accent: violet
 title: "Teaching"
 permalink: /teaching/
 ---

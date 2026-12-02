@@ -4,7 +4,7 @@
   when: "2026"
   url: "https://uob-coms30094.github.io/2026/"
   figure: /images/teaching/labs.svg
-  summary: "I created labs and the coursework for this final-year unit on intelligent agents and multi-agent systems. Five labs take students from a single agent in a gridworld to teams of LLM agents; the coursework is on norms and learning in a factory environment."
+  summary: "I created labs and the coursework for this final-year unit on intelligent agents and multi-agent systems. The labs take students from a single agent in a gridworld to teams of LLM agents."
   links:
     - { label: "W1 Gridworld agent", url: "https://uob-coms30094.github.io/2026/lab-w1" }
     - { label: "W3 Search and rescue coordination", url: "https://uob-coms30094.github.io/2026/lab-w3" }

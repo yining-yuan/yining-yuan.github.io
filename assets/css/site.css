@@ -1,12 +1,18 @@
 /* One accent colour. Change --accent to restyle the whole site. */
 :root {
-  --accent: #3b6fd4;
+  --accent: #0c9a96;
   --ink: #1f2328;
   --muted: #6b7280;
   --line: #e9e9e9;
   --tint: #f5f7fb;
   --width: 860px;
 }
+
+/* Per-page accent, set with `accent:` in a page's front matter. Default is turquoise. */
+body.accent-turquoise { --accent: #0c9a96; }
+body.accent-violet { --accent: #7446d8; }
+body.accent-magenta { --accent: #c81e8a; }
+body.accent-black { --accent: var(--ink); }
 
 * { box-sizing: border-box; }
 
@@ -40,6 +46,11 @@ nav.top {
 .top-name { color: var(--ink); font-weight: 700; letter-spacing: 0.01em; }
 .top-links a { color: var(--muted); margin-left: 24px; }
 .top-links a.here, .top-links a:hover { color: var(--ink); text-decoration: none; }
+/* Each nav item takes its own page's colour on hover and when it is the current page. */
+.top-links a.nav-turquoise:hover, .top-links a.nav-turquoise.here { color: #0c9a96; }
+.top-links a.nav-violet:hover, .top-links a.nav-violet.here { color: #7446d8; }
+.top-links a.nav-magenta:hover, .top-links a.nav-magenta.here { color: #c81e8a; }
+.top-links a.nav-black:hover, .top-links a.nav-black.here { color: var(--ink); }
 
 /* ---------- opening ---------- */
 .hello {

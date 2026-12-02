@@ -1,9 +1,16 @@
 main:
   - title: "Research"
     url: /research/
+    accent: turquoise
 
   - title: "Teaching"
     url: /teaching/
+    accent: violet
+
+  - title: "Projects"
+    url: /projects/
+    accent: magenta
 
   - title: "CV"
     url: /cv/
+    accent: black
