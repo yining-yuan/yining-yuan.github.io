@@ -11,5 +11,5 @@ featured: false
 venue_short: "COINE @ AAMAS 2026"
 authors: "J. Woodgate, D. E. Collins, Y. Yuan, N. Ajmeri"
 summary: "A re-framing of transparency, interpretability and explainability for multi-agent systems."
-figure: /images/research/transparency.svg
+figure: /images/research/transparency.png
 ---
