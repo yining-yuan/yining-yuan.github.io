@@ -1,0 +1,17 @@
+<article class="paper">
+  <a class="paper-fig" href="{{ p.url | relative_url }}" aria-label="{{ p.title | escape }}">
+    <img src="{{ p.figure | relative_url }}" alt="" loading="lazy">
+  </a>
+  <div class="paper-text">
+    <p class="venue">{{ p.venue_short }}{% if p.status %} <span class="status">{{ p.status }}</span>{% endif %}</p>
+    <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+    <p class="summary">{{ p.summary }}</p>
+    <p class="authors">{{ p.authors | replace: "Y. Yuan", "<strong>Y. Yuan</strong>" }}</p>
+    <p class="links">
+      <a href="{{ p.url | relative_url }}">Details</a>
+      {% if p.paperurl %}<a href="{{ p.paperurl }}">PDF</a>{% endif %}
+      {% if p.codeurl %}<a href="{{ p.codeurl }}">Code</a>{% endif %}
+      {% if p.demourl %}<a href="{{ p.demourl }}">Demo</a>{% endif %}
+    </p>
+  </div>
+</article>

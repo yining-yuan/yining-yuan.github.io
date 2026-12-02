@@ -1,116 +1,148 @@
----
-layout: default
-title: CV of Yining Yuan
----
-<div class="cv">
-				
-				<h1>Curriculum Vitae of Yining Yuan</h1>
-				<address>
-				<strong>University of Bristol</strong><br>
-				Bristol<br>
-				United Kingdom<br>
-				<span class="obfuscate">yining.yuan@bristol.ac.uk</span>
-				</address>
-				<p style="text-align: center">
-					Current Computer Science Ph.D. student at the University of Bristol. Research interests are in multi-agent systems and AI, specifically interventions for building prosocial decision making agents in heterogeneous socio-technical systems.</p>
-			
-				<hr class="solid">
-				<h2>Education</h2>
-				<hr class="solid">
+\documentclass{resume}
+\usepackage{hyperref}
+\usepackage{ctex}
+\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Yining Yuan}
+\address{\addressSep~ yining.yuan@bristol.ac.uk \addressSep~ \href{https://www.linkedin.com/in/yining-yuan-15352b234/}{LinkedIn} \addressSep~ \href{https://yining-yuan.github.io/}{AcademicPage}} 
 
-				<h3>Ph.D. Computer Science, University of Bristol, UK</h3>
-				<i class="dates">January 2024 - January 2028</i>
-				<ul class="publications-list">
-					<li>Project Title: Interventions for Building Prosocial Decision Making Agents in MAS.</li>
-				</ul>
+\begin{document}
 
-				<h3>M.Sc. Data Science (3+1 AMD Programme): Distinction, University of Bristol, UK</h3>
-				<i class="dates">September 2022 - September 2023</i>
-				<ul class="publications-list">
-					<li>Dissertation: Multi-Granular Evaluation of Diverse Counterfactual Explanations.</li>
-				</ul>
+\begin{rSection}{Research Summary}
+My research models the norm lifecycle in open multi-agent systems: how agents comply with, internalise, and revise norms as they interact. I study each stage in a different agent paradigm. With heuristic agents, I showed that hybrid sanctioning, combining centralised and decentralised enforcement, improves norm compliance over either alone (EUMAS 2026). With reinforcement learning agents, I proposed a mechanism for norm internalisation in which agents learn an internal reward model from external regulation and continue to comply once that regulation is removed (AAAI 2027). With LLM agents, I am studying how agents explain, clarify, coordinate, and collectively revise norms expressed in formal and natural language. I also work on explainability for sequential decision-making, publishing at ICAART and at AAMAS and IJCAI-ECAI workshops.
+\end{rSection}
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
 
-				<h3>B.Sc. Information Management and Information Systems, Dalian University of Technology, Dalian, China</h3>
-				<i class="dates">September 2019 - June 2023</i>
-				<ul class="publications-list">
-					<li>Overall grade: 89.5/100</li>
-					<li>Coursework includes: Business Analysis, System Analytics and Design, Organisation Studies.</li>
-				</ul>
+\begin{rSection}{Education}
+{\bf University of Bristol, Bristol, UK} \hfill {\em Jan. 2024 - Jan. 2028} 
+\\ PhD Computer Science 
+\\ Project Title: Prosocial Decision-Making Agents in Socio-Technical Systems.
 
+{\bf University of Bristol, Bristol, UK} \hfill {\em Sept. 2022 - Sept. 2023} 
+\\ MSc in Data Science (3+1 AMD Programme) \hfill {Distinction}
+\\Dissertation: Multi-Granular Evaluation of Diverse Counterfactual Explanations.
 
+{\bf Dalian University of Technology, Dalian, China} \hfill {\em Sept. 2019 - June 2023} 
+\\ BSc in Information Management and Information Systems \hfill {Overall grade: 89.5/100}
+\\ Coursework includes: Business Analysis, System Analytics and Design, Organisation Studies.
 
-				<hr class="solid">
-				<h3>Publications</h3>
-				<hr class="solid">
+\end{rSection}
 
-				<p>February 2024. Multi-Granular Evaluation of Counterfactual Explanations. ICAART, Rome.</p>
+%----------------------------------------------------------------------------------------
+%	Publication SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Publications}
+{\it Conference Papers} \\
+{\bf Beyond Compliance: Norm Internalisation in Multi-Agent Systems} \\ {\textbf{Yuan, Y.}, Liu, W., \& Ajmeri, N.} \hfill {AAAI 2027 (Main Technical Track)} \\
+{\bf Hybrid Sanctioning for Improved Social Norms Compliance}\\ {\textbf{Yuan, Y.}, Liu, W., \& Ajmeri, N.} \hfill {EUMAS 2026 (full paper)} \\
+{\bf Multi-Granular Evaluation of Counterfactual Explanations} \\ {\textbf{Yuan, Y.}, McAreavey, K., Li, S., \& Liu, W.} \hfill {ICAART 2024 (full paper)} \\[6pt]
+{\it Workshop Papers} \\
+{\bf CSTA++: Unifying State, Action Temporal Abstractions and Causal Information for Contrastive Policy Explanations} \\ {Liu, X., \textbf{Yuan, Y.}, \& Liu, W.} \hfill {XAI$@$IJCAI-ECAI 2026} \\
+{\bf Re-Framing Transparency, Interpretability, and Explainability for Multi-Agent Systems}\\ {Woodgate, J., Collins, D. E., \textbf{Yuan, Y.}, \& Ajmeri, N.} \hfill {COINE$@$AAMAS 2026} \\
+{\bf Long-term Effects of Fairness Metrics on Population Dynamics}\\ {Dankloff, M., \textbf{Yuan, Y.}, Ajmeri, N., \& Yazdanpanah, V.} \hfill {C-MAS$@$AAMAS 2026}
+\end{rSection}
+%----------------------------------------------------------------------------------------
+%	EXPERIENCE SECTION
+%--------------------------------------------------------------------------------------
+\begin{rSection}{Work Experience}
 
-				<hr class="solid">
-				<h3>Research Presentations</h3>
-				<hr class="solid">
+{\bf PolicyBristol Research Associate}\hfill {University of Bristol} \hfill {\em May. 2026 - Now}\\
+- Built reproducible Python pipelines that aggregate deprivation indicators from UK national sources. \\
+- Developed an interactive data-story website on deprivation and inequality in Bristol, covering education, housing, health and economy with ten-year trend charts and ranked comparisons against other major cities. \\
 
-				<p>April 2025. Social AI and Multi-Agent Systems at Bristol. CCAIS Seminars, Online.</p>
+{\bf Ask-JGI Data Scientist}\hfill {University of Bristol} \hfill {\em Sep. 2025 - Sep. 2026}\\
+- Handled 20 research queries providing AI support across the university, scoping problems with non-specialist researchers in fields from medicine, social policy,  history and the arts. \\
+- Worked in a team delivering NLP and topic modelling, probabilistic record linkage, Bayesian and multilevel statistical modelling, automated data-extraction pipelines, and web-based research tools. \\
+- Developed a statistical pipeline to discover and confirm musical features predicting listener preference across 800 AI-generated chord progressions and a 5-session repeated-listening study. \\
 
-				<p>March 2025. MAS for Tackling Social Dilemmas. AI UK, London.</p>
+{\bf Teaching Assistant}\hfill {University of Bristol} \hfill {\em Jan. 2024 - Now}\\
+- Co-supervised a bachelor's thesis on ethical decision-making in LLM agents; the paper is under review.
+- Designed the practical lab series for a final-year bachelor's unit on intelligent agents and multi-agent systems, across message-passing communication, warehouse coordination, game theory, multi-agent reinforcement learning, voting and auction mechanisms, and multi-LLM agent orchestration. \\
+- Supported and graded master's courses across data visualisation, NLP and statistics, addressing diverse needs and communicating complex concepts clearly. \\
 
-                <hr class="solid">
-				<h2>Academic Projects</h2>
-				<hr class="solid">
+{\bf Product Support Intern} \hfill{SAP, Dalian} \hfill {\em June 2022 - Sept. 2022}\\
+- Developed an automatic email notification system in Python to improve team efficiency. \\
+- Provided back-end system testing and debugging for international customers. \\
+- Collaborated with global product support teams to resolve technical issues, demonstrating cross-cultural communication skills.
 
-				<h3> Hybrid Sanctioning for Improved Social Norms Compliance</h3>
-				<i class="dates">May 2024 - September 2025</i>
-				<ul class="publications-list">
-					<li>Designed and implemented a hybrid sanctioning mechanism that combines centralised and decentralised approaches to enforce social norms in multi-agent systems.</li>
-					<li>Developed agent-based simulation models to evaluate norm compliance under various population densities.</li>
-					<li>Created formal mathematical frameworks to model norm compliance behaviour, resulting in demonstrably faster and more effective norm adoption compared to traditional sanctioning methods.</li>
-				</ul>
+{\bf Remote Intern} \hfill {World Association for Sustainable Development, London} \hfill {\em March 2022 - June 2022}\\
+- Conducted bibliographic work on knowledge management. \\
+- Performed detailed data entry and analysis in several different international projects. \\
+- Managed official LinkedIn and Facebook accounts, increasing average engagement metrics.\\
 
-				<h3>Multi-Granular Evaluation of Counterfactual Explanations</h3>
-				<i class="dates">May 2023 - October 2023</i>
-				<ul class="publications-list">
-					<li>Led comparative analysis of multiple explanation algorithms in the field of Explainable AI.</li>
-					<li>Identified research gaps and proposing innovative evaluation methodologies.</li>
-					<li>Published in an international conference and made findings accessible to non-technical audiences.</li>
-				</ul>
-
-                <hr class="solid">
-				<h2>Work Experience</h2>
-				<hr class="solid">
-
-				<h3>Ask-JGI Data Scientist, University of Bristol</h3>
-				<i class="dates">September 2025 - September 2026</i>
-				<ul class="publications-list">
-					<li>Collaborating with researchers from different disciplines, provide coding support.</li>
-					<li>Recommending suitable tools and methods for modelling, machine learning and statistics.</li>
-				</ul>
-
-				<h3>Product Support Intern, SAP, Dalian</h3>
-				<i class="dates">June 2022 - September 2022</i>
-				<ul class="publications-list">
-					<li>Developed an automatic email notification system in Python to improve team efficiency.</li>
-					<li>Provided back-end system testing and debugging for international customers.</li>
-					<li>Collaborated with global product support teams to resolve technical issues, demonstrating cross-cultural communication skills.</li>
-				</ul>
-
-				<h3>Remote Intern, World Association for Sustainable Development, London</h3>
-				<i class="dates">March 2022 - June 2022</i>
-				<ul class="publications-list">
-					<li>Conducted bibliographic work on knowledge management.</li>
-					<li>Performed detailed data entry and analysis in several different international projects.</li>
-					<li>Managed official LinkedIn and Facebook accounts, increasing average engagement metrics.</li>
-				</ul>
-
-				<hr class="solid">
-				<h2>Teaching Experience</h2>
-				<hr class="solid">
-
-				<h3>Teaching Assistant, Department of Computer Science, University of Bristol, UK</h3>
-				<i class="dates">January 2024 - April 2025</i>
-				<ul class="publications-list">
-					<li>Supported students across three teaching blocks in MSc Data Science modules.</li>
-					<li>Developed strong interpersonal skills through addressing diverse student needs and communicating complex concepts clearly.</li>
-					<li>Work collaboratively with fellow students in Microsoft Office Suite to mark and record grades.</li>
-				</ul>
+\end{rSection}
 
 
-</div> 
+% %--------------------------------------------------------------------------------
+% %    ACTIVITIES
+% %-----------------------------------------------------------------------------------------------
+% \begin{rSection}{Leadership \& Social Activities}
+
+% % {\bf Student Member} \hfill {Dance Society at UoB} \hfill {\em Jan. 2024 - Apr. 2025}\\
+% % - Participated in regular training sessions, rehearsals and contributed to the annual showcase. \\
+
+% % {\bf Student Finance Manager} \hfill {Intelligent Robot Lab at DUT} \hfill {\em Sept. 2021 - July 2022}\\
+% % - Refined and maintained expense claim procedures for the team. \\
+% % - Planned and allocated research and advertising budgets. \\
+
+% {\bf Deputy Head} \hfill {DUT Art Troupe} \hfill {\em Sept. 2021 - July 2022}\\
+% - Created promotional materials and managed social media content. \\
+% - Organised 5 performances for university ceremonies, including dances, bands, orchestras and dramas. \\
+% - Mentored junior members and led team-building activities to foster a collaborative environment amongst performers.\\
+% \end{rSection}
+
+%--------------------------------------------------------------------------------
+%    PRESENTATIONS
+%-----------------------------------------------------------------------------------------------
+\begin{rSection}{Public Presentations}
+{Social AI and Multi-Agent Systems at Bristol} \hfill {CCAIS Seminars, Online} \hfill {\em Apr. 2025} \\
+{MAS for Tackling Social Dilemmas} \hfill {AI UK, London} \hfill {\em Mar. 2025} \\
+% {Ask a Bristol Student Panel Event}\hfill{UoB International Partnerships Team, Online} \hfill {\em Apr. 2023}
+\end{rSection}
+
+%--------------------------------------------------------------------------------
+%    PROJECTS
+%-----------------------------------------------------------------------------------------------
+% \begin{rSection}{Research Projects}
+
+% {\bf Hybrid Sanctioning for Improved Social Norms Compliance}\hfill{UoB} \hfill {\em May 2024 - Jan. 2025}\\
+% - Designed and implemented \textbf{Hyena}, a novel hybrid sanctioning mechanism that combines centralised and decentralised approaches to enforce social norms in multi-agent systems. \\
+% - Developed agent-based simulation models to evaluate norm compliance under various population densities. \\
+% - Created formal mathematical frameworks to model norm compliance behaviour, resulting in demonstrably faster and more effective norm adoption compared to traditional sanctioning methods.\\
+
+
+% {\bf Multi-Granular Evaluation of Counterfactual Explanations}\hfill{UoB} \hfill {\em May 2023 - Oct. 2023}\\
+% - Led comparative analysis of multiple explanation algorithms in the field of Explainable AI.\\
+% - Identified research gaps and proposing innovative evaluation methodologies.\\
+% - Published in an international conference and made findings accessible to non-technical audiences. \\
+
+% {\bf Assessing the Effectiveness of Clean Air Policies in Bristol}\hfill {UoB} \hfill {\em Jan. 2023 - May. 2023}\\
+% - Conducted comprehensive data analysis on Bristol's environmental datasets to evaluate clean air policies and electric vehicle adoption. \\
+% - Applied statistical methods and machine learning techniques to assess correlations between charging infrastructure, EV uptake, and air quality improvements. \\
+% - Developed data visualisation dashboards to communicate complex environmental relationships to stakeholders.\\
+
+% {\bf Market Research on Virtual Idol Consumption Behaviour}\hfill{DUT} \hfill {\em Jan. 2022 - Apr. 2022}\\
+% - Conducted path analysis based on structural equation modelling to identify drivers of virtual idol consumption among Gen-Z. \\
+% - Applied quantitative analysis techniques to explore cross-cultural digital trends and engagement patterns, demonstrating the ability to understand global digital communities.\\
+% \end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	SKILLS SECTION
+%----------------------------------------------------------------------------------------
+% \begin{rSection}{Skills}
+% {\bf Technical Skills: } Microsoft Office Suite, statistical modelling, software development.\\
+% {\bf Interpersonal Skills:} Cross-cultural communication, public speaking, student engagement, event organisation, team collaboration.\\
+% {\bf Languages:} English (Fluent), Chinese (Native)
+% \end{rSection}
+
+\begin{rSection}{Awards and Scholarships}
+{\bf University of Bristol - Chinese Scholarship Council Joint PhD Scholarship} \hfill{\em Jan 2024} \\
+{\bf First Prize}\hfill {China Undergraduate Mathematical Contest in Modelling} \hfill{\em Feb. 2022}\\
+{\bf Third Prize}\hfill {China Undergraduate Market Research and Analysis Competition}\hfill{\em Sep. 2021}\\
+\end{rSection}
+
+
+\end{document}

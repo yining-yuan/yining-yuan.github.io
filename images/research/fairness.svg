@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b6fd4"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa3b2"/></marker>
+</defs>
+<rect width="460" height="280" fill="#f5f7fb"/>
+<line x1="60" y1="40" x2="60" y2="228" stroke="#1f2328" stroke-width="1.6"/><line x1="60" y1="228" x2="420" y2="228" stroke="#1f2328" stroke-width="1.6"/><path d="M60 130 C140 126 200 104 270 82 S380 58 420 54" fill="none" stroke="#3b6fd4" stroke-width="2.6"/><path d="M60 134 C140 140 200 160 270 180 S380 200 420 204" fill="none" stroke="#1f2328" stroke-width="2.6" stroke-dasharray="7 5"/><text x="414" y="42" text-anchor="end" fill="#3b6fd4">group A</text><text x="414" y="192" text-anchor="end" fill="#1f2328">group B</text><text x="240" y="254" text-anchor="middle" fill="#9aa3b2">time</text><text x="34" y="134" text-anchor="middle" fill="#9aa3b2" transform="rotate(-90 34 134)">population</text>
+</svg>
