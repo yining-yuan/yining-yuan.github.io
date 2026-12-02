@@ -50,8 +50,8 @@ redirect_from:
 <div class="row">
   <h3>Teaching Assistant, University of Bristol</h3><span class="when">Jan 2024 – now</span>
   <ul>
-    <li>Co-supervised a bachelor's thesis on ethical decision-making in LLM agents; the paper is under review.</li>
-    <li>Designed the practical lab series for a final-year unit on intelligent agents and multi-agent systems: message-passing communication, warehouse coordination, game theory, multi-agent reinforcement learning, voting and auction mechanisms, and multi-LLM agent orchestration.</li>
+    <li>Co-supervised a bachelor's thesis on building trustworthy LLMs for coding tasks; the paper is under review.</li>
+    <li>Created labs for <a href="https://uob-coms30094.github.io/2026/">COMS30094 Intelligent Agents (2026)</a>, a final-year unit on intelligent agents and multi-agent systems: gridworld agents, search and rescue coordination, strategic interactions, learning agents, and multi-LLM agents. Also created the coursework, on norms and learning in a factory environment.</li>
     <li>Supported and graded master's courses in data visualisation, NLP and statistics.</li>
   </ul>
 </div>
