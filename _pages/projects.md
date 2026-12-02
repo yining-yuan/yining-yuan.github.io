@@ -1,5 +1,6 @@
 ---
 layout: site
+icon: projects
 accent: magenta
 title: "Projects"
 permalink: /projects/

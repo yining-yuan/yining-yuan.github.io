@@ -28,6 +28,7 @@ defaults:
       type: publications
     values:
       layout: paper
+      icon: research
   - scope:
       path: ""
       type: pages

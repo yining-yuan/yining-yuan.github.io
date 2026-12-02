@@ -1,5 +1,6 @@
 ---
 layout: site
+icon: research
 title: "Research"
 permalink: /research/
 redirect_from:

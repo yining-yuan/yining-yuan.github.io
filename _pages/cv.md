@@ -1,5 +1,6 @@
 ---
 layout: site
+icon: cv
 accent: black
 title: "CV"
 permalink: /cv/
